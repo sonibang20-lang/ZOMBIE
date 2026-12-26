@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Remix Remix Game Tanah \u0026 Langit",
+  "description": "Game layar penuh miring otomatis dengan analog, tombol loncat, lari, dan tembak di map tanah dan langit.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
